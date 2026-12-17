@@ -1,0 +1,9 @@
+{
+  "length_km": 120,
+  "traffic_vehicles_day": 12000,
+  "maintenance_per_km_year": 45000,
+  "speed_limit_kmh": 90,
+  "initial_condition": 78,
+  "years": 15,
+  "heavy_share_pct": 18
+}
