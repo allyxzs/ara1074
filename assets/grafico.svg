@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" role="img" aria-label="Pavement condition by year">
+<rect width="880" height="470" fill="#04141a"/>
+<text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#ecfeff">ARA 1074 — Pavement condition over years</text>
+<line x1="80" y1="400.0" x2="800" y2="400.0" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="38" y="405.0" font-family="monospace" font-size="13" fill="#99f6e4">0</text>
+<line x1="80" y1="325.0" x2="800" y2="325.0" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="38" y="330.0" font-family="monospace" font-size="13" fill="#99f6e4">25</text>
+<line x1="80" y1="250.0" x2="800" y2="250.0" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="38" y="255.0" font-family="monospace" font-size="13" fill="#99f6e4">50</text>
+<line x1="80" y1="175.0" x2="800" y2="175.0" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="38" y="180.0" font-family="monospace" font-size="13" fill="#99f6e4">75</text>
+<line x1="80" y1="100.0" x2="800" y2="100.0" stroke="#ffffff" stroke-opacity="0.12"/>
+<text x="38" y="105.0" font-family="monospace" font-size="13" fill="#99f6e4">100</text>
+<line x1="80" y1="295.0" x2="800" y2="295.0" stroke="#fb7185" stroke-dasharray="7 6"/>
+<text x="806" y="300.0" font-family="monospace" font-size="12" fill="#fda4af">rehab</text>
+<polyline points="80.0,166.0 128.0,167.8 176.0,169.6 224.0,171.4 272.0,173.2 320.0,175.0 368.0,176.8 416.0,178.6 464.0,180.4 512.0,182.2 560.0,184.0 608.0,185.8 656.0,187.6 704.0,189.4 752.0,191.2 800.0,193.0" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="80.0,166.0 128.0,164.2 176.0,162.7 224.0,160.9 272.0,159.1 320.0,157.3 368.0,155.8 416.0,154.0 464.0,152.2 512.0,150.4 560.0,148.9 608.0,147.1 656.0,145.3 704.0,143.5 752.0,142.0 800.0,140.2" fill="none" stroke="#a3e635" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="80.0,166.0 128.0,173.2 176.0,180.4 224.0,187.6 272.0,194.8 320.0,202.0 368.0,209.2 416.0,216.4 464.0,223.6 512.0,230.8 560.0,238.0 608.0,245.2 656.0,252.4 704.0,259.6 752.0,266.8 800.0,277.9" fill="none" stroke="#fb7185" stroke-width="4" stroke-linejoin="round"/>
+<line x1="80" y1="436" x2="114" y2="436" stroke="#2dd4bf" stroke-width="5"/>
+<text x="122" y="441" font-family="monospace" font-size="14" fill="#ccfbf1">Base · 69</text>
+<line x1="330" y1="436" x2="364" y2="436" stroke="#a3e635" stroke-width="5"/>
+<text x="372" y="441" font-family="monospace" font-size="14" fill="#ccfbf1">More maintenance · 87</text>
+<line x1="580" y1="436" x2="614" y2="436" stroke="#fb7185" stroke-width="5"/>
+<text x="622" y="441" font-family="monospace" font-size="14" fill="#ccfbf1">Low maintenance · 41</text>
+<text x="80" y="424" font-family="monospace" font-size="13" fill="#99f6e4">year 0</text>
+<text x="742" y="424" font-family="monospace" font-size="13" fill="#99f6e4">year 15</text>
+</svg>

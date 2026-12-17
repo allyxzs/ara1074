@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1074 Road Lab logo">
+  <rect width="240" height="240" rx="52" fill="#04141a"/>
+  <path d="M52 196 L104 52 L136 52 L188 196 Z" fill="#0f2b33" stroke="#2dd4bf" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="120" y1="70" x2="120" y2="92" stroke="#ecfeff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="120" y1="112" x2="120" y2="142" stroke="#ecfeff" stroke-width="8" stroke-linecap="round"/>
+  <line x1="120" y1="162" x2="120" y2="196" stroke="#ecfeff" stroke-width="9" stroke-linecap="round"/>
+  <rect x="34" y="206" width="172" height="10" rx="5" fill="#ffffff" opacity="0.18"/>
+  <rect x="34" y="206" width="112" height="10" rx="5" fill="#2dd4bf"/>
+  <circle cx="146" cy="211" r="14" fill="#ecfeff" stroke="#2dd4bf" stroke-width="6"/>
+</svg>
